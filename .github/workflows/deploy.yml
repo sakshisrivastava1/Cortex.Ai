@@ -33,7 +33,8 @@ jobs:
         run: |
           docker build \
           -f /backend/gateway/Dockerfile \
-          -t gateway backend
+          -t gateway:latest\
+           backend
 
       - name: tag Gateway
         run: |
@@ -50,7 +51,8 @@ jobs:
         run: |
           docker build \
           -f /backend/services/auth/Dockerfile \
-          -t auth-service backend
+          -t auth-service:latest\
+           backend
 
       - name: tag Auth
         run: |
@@ -67,7 +69,8 @@ jobs:
         run: |
           docker build \
           -f /backend/services/chat/Dockerfile \
-          -t chat-service backend
+          -t chat-service:latest\
+           backend
 
       - name: tag Chat
         run: |
@@ -84,7 +87,8 @@ jobs:
         run: |
           docker build \
           -f /backend/services/agent/Dockerfile \
-          -t agent-service backend
+          -t agent-service:latest\
+           backend
 
       - name: tag Agent
         run: |
@@ -101,7 +105,8 @@ jobs:
         run: |
           docker build \
           -f /backend/services/billing/Dockerfile \
-          -t billing-service backend
+          -t billing-service:latest\
+           backend
 
       - name: tag Billing
         run: |
